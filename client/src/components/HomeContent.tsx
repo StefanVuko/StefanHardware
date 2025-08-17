@@ -2,18 +2,9 @@ import { useEffect, useState } from "react";
 import Author from "./Author";
 import BlogPreview from "./BlogPreview";
 import EmptySpace from "./EmptySpace";
+import { defaultBlogs } from "@/data/defaultBlogs";
 
 function HomeContent() {
-  const [pinnedBlogs, setPinnedBlogs] = useState([]);
-
-  useEffect(() => {
-    fetch(`${process.env.NEXT_PUBLIC_API_URL}/getPinnedBlogs`, {
-      method: "GET",
-    })
-      .then((resp) => resp.json())
-      .then((resp) => setPinnedBlogs(resp));
-  }, []);
-
   return (
     <>
       <div className="home--image--container">
@@ -37,7 +28,7 @@ function HomeContent() {
           <h2>Pinned Blogs</h2>
         </div>
         <div className="home--blog--preview">
-          {pinnedBlogs.map((blog: any) => {
+          {defaultBlogs.map((blog: any) => {
             return (
               <BlogPreview
                 key={blog.id}
