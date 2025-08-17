@@ -1,8 +1,17 @@
-import { Link } from "react-router";
+'use client';
+
+import Link from "next/link";
 import Keyword from "./Keyword";
 
-function BlogPreview(props: any) {
-  function splitKeywords(keywords: any) {
+interface BlogPreviewProps {
+  id: string;
+  heading: string;
+  summary: string;
+  keywords: string;
+}
+
+function BlogPreview({ id, heading, summary, keywords }: BlogPreviewProps) {
+  function splitKeywords(keywords: string) {
     return keywords.split(";");
   }
 
@@ -10,14 +19,14 @@ function BlogPreview(props: any) {
     <>
       <div className="blog--preview--container">
         <div className="blog--preview--heading">
-          <Link to={`/blog?id=${props.id}`}>
-            <h2>{props.heading}</h2>
+          <Link href={`/blogs/${id}`}>
+            <h2>{heading}</h2>
           </Link>
         </div>
         <div className="blog--preview--text">
-          <p>{props.summary}</p>
+          <p>{summary}</p>
           <div className="blog--preview--keyword">
-            {splitKeywords(props.keywords).map((keyword: any) => {
+            {splitKeywords(keywords).map((keyword: string) => {
               return <Keyword key={keyword} text={keyword} />;
             })}
           </div>

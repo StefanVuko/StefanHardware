@@ -1,3 +1,5 @@
+'use client';
+
 function Filter({ onSortChange, onTagChange }: any) {
   const handleTagClick = (tag: string) => {
     // This toggles the tag selection (add/remove tag)

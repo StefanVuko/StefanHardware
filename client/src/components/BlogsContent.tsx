@@ -1,10 +1,14 @@
+'use client';
+
+'use client';
+
 import { useState, useEffect } from "react";
 import BlogPreview from "./BlogPreview";
-import { CiCirclePlus } from "react-icons/ci";
-import { CiFilter } from "react-icons/ci";
+import { CiCirclePlus, CiFilter } from "react-icons/ci";
 import Modal from "react-modal";
 import AddBlog from "./AddBlog";
 import Filter from "./Filter";
+import { Blog } from "@/types";
 
 function BlogsContent() {
   const [blogs, setBlogs] = useState([]);
@@ -37,13 +41,16 @@ function BlogsContent() {
   };
 
   useEffect(() => {
-    fetch(`/getBlogs`, {
+    fetch(`${process.env.NEXT_PUBLIC_API_URL}/getBlogs`, {
       method: "GET",
     })
       .then((resp) => resp.json())
       .then((resp) => {
         setBlogs(resp.blogs);
         setFilteredBlogs(resp.blogs);
+      })
+      .catch(error => {
+        console.error('Error fetching blogs:', error);
       });
   }, []);
 

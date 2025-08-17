@@ -1,60 +1,61 @@
-import { useEffect, useState } from "react";
-import { CiTrash } from "react-icons/ci";
-import { CiPen } from "react-icons/ci";
-import { CiBookmarkPlus, CiBookmarkRemove } from "react-icons/ci";
-import { Link } from "react-router";
+"use client";
+
+import { useState } from "react";
+import {
+  CiTrash,
+  CiPen,
+  CiBookmarkPlus,
+  CiBookmarkRemove,
+} from "react-icons/ci";
+import Link from "next/link";
 import Modal from "react-modal";
 import EditBlog from "./EditBlog";
 import Keyword from "./Keyword";
+import { Blog } from "@/types";
+import { useEffect } from "react";
 
-Modal.setAppElement("#root");
+interface BlogComponentProps {
+  blog: Blog;
+}
 
-function BlogComponent() {
-  function splitKeywords(keywords: any) {
+function BlogComponent({ blog }: BlogComponentProps) {
+  useEffect(() => {
+    if (typeof window !== 'undefined') {
+      Modal.setAppElement('body');
+    }
+  }, []);
+
+  function splitKeywords(keywords: string) {
     return keywords.split(";");
   }
 
-  function getId() {
-    const url = window.location.href;
-
-    const queryString = url.split("?")[1];
-    const params = new URLSearchParams(queryString);
-    const id = params.get("id");
-
-    return id;
-  }
-
-  const getBlogData = async (id: string) => {
-    fetch(`/getBlogById?id=${id}`, {
-      method: "GET",
-    })
-      .then((resp) => resp.json())
-      .then((resp) => setBlog(resp));
+  const deleteBlog = async (id?: number) => {
+    if (!id) return;
+    try {
+      const response = await fetch(`/api/blogs/${id}`, {
+        method: "DELETE",
+      });
+      if (!response.ok) {
+        throw new Error('Failed to delete blog');
+      }
+    } catch (error) {
+      console.error('Error deleting blog:', error);
+    }
   };
 
-  const deleteBlog = async (id: string) => {
-    console.log("deleted");
-    fetch(`/deleteBlogById?id=${id}`, {
-      method: "DELETE",
-    });
+  const updateBlogPinStatus = async (id?: number) => {
+    if (!id) return;
+    try {
+      const response = await fetch(`/api/blogs/${id}/pin`, {
+        method: "PATCH",
+      });
+      if (!response.ok) {
+        throw new Error('Failed to update pin status');
+      }
+    } catch (error) {
+      console.error('Error updating pin status:', error);
+    }
   };
-
-  const updateBlogPinStatus = async (id: string) => {
-    fetch(`/updateBlogPinStatus?id=${id}`, {
-      method: "PATCH",
-    }).then((resp) => console.log(resp.status));
-  };
-
-  const [blog, setBlog] = useState({
-    heading: "",
-    date: "",
-    type: "",
-    text: "",
-    summary: "",
-    id: "",
-    keywords: "",
-    isPinned: "",
-  });
 
   const [isModalOpen, setIsModalOpen] = useState(false);
 
@@ -65,11 +66,6 @@ function BlogComponent() {
   const handleCloseModal = () => {
     setIsModalOpen(false);
   };
-
-  useEffect(() => {
-    let id = getId();
-    getBlogData(id ? id : "");
-  }, []);
 
   return (
     <>
@@ -124,16 +120,19 @@ function BlogComponent() {
               isPinned={blog.isPinned}
             ></EditBlog>
           </Modal>
-          <Link onClick={() => deleteBlog(blog.id)} to="/">
+          <button onClick={() => deleteBlog(blog.id)} className="icon-button">
             <CiTrash className="blog--text--delete" />
-          </Link>
-          <Link onClick={() => updateBlogPinStatus(blog.id)} to="/">
+          </button>
+          <button
+            onClick={() => updateBlogPinStatus(blog.id)}
+            className="icon-button"
+          >
             {blog.isPinned ? (
               <CiBookmarkRemove className="blog--text--pin" />
             ) : (
               <CiBookmarkPlus className="blog--text--pin" />
             )}
-          </Link>
+          </button>
         </div>
       </div>
     </>

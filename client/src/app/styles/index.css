@@ -1,9 +1,3 @@
-@font-face {
-  font-family: "Inter";
-  src: local("Inter"),
-    url("../assets/fonts/Inter-Regular.ttf") format("truetype");
-}
-
 :root {
   --background: #1e201e;
   --background--dark: #181a18;

@@ -7,7 +7,7 @@ function HomeContent() {
   const [pinnedBlogs, setPinnedBlogs] = useState([]);
 
   useEffect(() => {
-    fetch(`/getPinnedBlogs`, {
+    fetch(`${process.env.NEXT_PUBLIC_API_URL}/getPinnedBlogs`, {
       method: "GET",
     })
       .then((resp) => resp.json())

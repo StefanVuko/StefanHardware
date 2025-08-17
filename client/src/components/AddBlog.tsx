@@ -1,5 +1,7 @@
+'use client';
+
 import { useState } from "react";
-import { Link } from "react-router";
+import Link from "next/link";
 
 function AddBlog() {
   const [text, setText] = useState("Text...");
@@ -28,17 +30,15 @@ function AddBlog() {
     setKeywords(event.target.value); // Updates state when the input value changes
   };
 
-  const createBlog = () => {
-    const heading = (document.getElementById("heading") as HTMLInputElement)
-      .value;
+  const createBlog = async () => {
+    const heading = (document.getElementById("heading") as HTMLInputElement).value;
     const type = (document.getElementById("type") as HTMLInputElement).value;
-    const summary = (document.getElementById("summary") as HTMLInputElement)
-      .value;
+    const summary = (document.getElementById("summary") as HTMLInputElement).value;
     const text = (document.getElementById("text") as HTMLInputElement).value;
-    const keywords = (document.getElementById("keywords") as HTMLInputElement)
-      .value;
-    const date = "21.01.2025"; //LMAO
+    const keywords = (document.getElementById("keywords") as HTMLInputElement).value;
+    const date = new Date().toLocaleDateString();
     const isPinned = false;
+    
     const newBlog = {
       heading,
       text,
@@ -51,13 +51,25 @@ function AddBlog() {
 
     console.log(newBlog);
 
-    fetch(`/createNewBlog`, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify(newBlog),
-    }).then((resp) => console.log(resp.status));
+    try {
+      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/createNewBlog`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(newBlog),
+      });
+      
+      if (!response.ok) {
+        throw new Error('Failed to create blog');
+      }
+
+      console.log('Blog created successfully');
+      return response.status;
+    } catch (error) {
+      console.error('Error creating blog:', error);
+      throw error;
+    }
   };
 
   return (
@@ -137,13 +149,12 @@ function AddBlog() {
           </form>
         </div>
         <div className="edit--blog--button--container">
-          <Link to={`/`}>
+          <Link href="/" onClick={createBlog}>
             <input
               className="edit--blog--button"
               type="submit"
               value="Create Blog"
-              onClick={createBlog}
-            ></input>
+            />
           </Link>
         </div>
       </div>
