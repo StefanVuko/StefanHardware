@@ -9,9 +9,22 @@ function HomeContent() {
     <>
       <h1>Hardware News, Reviews & Analysis</h1>
       <p>
-        Welcome to Stefan's Hardware Blog – your source for the latest hardware
-        news, in-depth reviews, and technology trends. Stay informed about
-        everything related to hardware, components, and more.
+        Welcome to Stefan's Hardware Blog – your premier source for the latest
+        hardware news, in-depth reviews, and technology trends. Our expert team
+        delivers comprehensive coverage of PC components, peripherals, and
+        emerging technologies.
+      </p>
+      <p>
+        From detailed CPU and GPU analysis to motherboard reviews and storage
+        solutions, we help you stay ahead in the rapidly evolving hardware
+        landscape. Whether you're a tech enthusiast, professional, or casual
+        user, our in-depth articles provide valuable insights for making
+        informed hardware decisions.
+      </p>
+      <p>
+        Discover the latest innovations in computer hardware, performance
+        benchmarks, and expert recommendations. Join our community of hardware
+        enthusiasts and stay updated with cutting-edge technology developments.
       </p>
       <div className="home--image--container">
         <img
@@ -23,7 +36,7 @@ function HomeContent() {
             <p>Stefan's Hardware Blog</p>
           </div>
           <div className="home--image--p">
-            <p>My project for WFP-2 to measure SEO results</p>
+            <p>Expert Hardware Reviews & Technology Analysis</p>
           </div>
         </div>
       </div>
