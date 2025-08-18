@@ -1,0 +1,21 @@
+{
+  "score": 75,
+  "issues": [
+    {
+      "type": "missing alt attributes",
+      "description": "Some images are missing alt attributes, which are important for accessibility and SEO."
+    },
+    {
+      "type": "meta description",
+      "description": "The meta description is missing or too short. A good meta description should be between 50-160 characters."
+    },
+    {
+      "type": "heading structure",
+      "description": "The heading structure is not optimal. Ensure to use H1 for the main title and H2 for subheadings."
+    },
+    {
+      "type": "internal links",
+      "description": "Consider adding more internal links to improve navigation and SEO."
+    }
+  ]
+}
