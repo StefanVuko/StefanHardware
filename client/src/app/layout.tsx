@@ -24,6 +24,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        <meta name="description" content="Your page description here" />
+      </head>
       <body className={`${inter.className} app-container`}>
         <div className="site-wrapper">{children}</div>
       </body>

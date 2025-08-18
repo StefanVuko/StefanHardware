@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 import { AiOutlineHome } from "react-icons/ai";
 import Link from "next/link";
@@ -9,7 +9,7 @@ function Navbar() {
       <div className="navbar--left">
         <ul>
           <li className="navbar--item">
-            <Link href="/">
+            <Link href="/" aria-label="Home">
               <AiOutlineHome />
             </Link>
           </li>
