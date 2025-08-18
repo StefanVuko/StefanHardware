@@ -8,13 +8,16 @@ function HomeContent() {
   return (
     <>
       <div className="home--image--container">
-        <img src="/images/home.jpg" alt="Description of home image" />
+        <img
+          src="/images/home.jpg"
+          alt="Latest computer hardware components and tech gadgets"
+        />
         <div className="home--image--text">
           <div className="home--image--heading">
-            <p>Stefan's Hardware Blog</p>
+            <h1>Stefan's Hardware Blog</h1>
           </div>
           <div className="home--image--p">
-            <p>My project for WFP-2 to measure SEO results</p>
+            <h2>Latest Hardware Reviews and Tech News</h2>
           </div>
         </div>
       </div>
@@ -25,7 +28,7 @@ function HomeContent() {
       <EmptySpace></EmptySpace>
       <div className="home--blog--container">
         <div className="home--blog--heading">
-          <p>Pinned Blogs</p>
+          <h2>Featured Articles</h2>
         </div>
         <div className="home--blog--preview">
           {defaultBlogs.map((blog: any) => {
