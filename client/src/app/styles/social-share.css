@@ -1,0 +1,23 @@
+.social-share-container {
+  display: flex;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.social-share-link {
+  color: var(--text-color);
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.social-share-icon {
+  font-size: 1.5rem;
+}
+
+.social-share-link:hover {
+  color: var(--accent-color);
+}

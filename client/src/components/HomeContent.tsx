@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import Author from "./Author";
 import BlogPreview from "./BlogPreview";
 import EmptySpace from "./EmptySpace";
+import SocialShare from "./SocialShare";
 import { defaultBlogs } from "@/data/defaultBlogs";
 
 function HomeContent() {
@@ -21,6 +22,20 @@ function HomeContent() {
               Your trusted source for the latest hardware news, reviews, and
               tech insights
             </p>
+          </div>
+          <div className="home--image--desc">
+            <p>
+              Discover the latest in computer hardware technology, from
+              cutting-edge GPUs to next-generation CPUs. Get expert insights,
+              performance benchmarks, and detailed comparisons to make informed
+              tech decisions.
+            </p>
+          </div>
+          <div className="social-share-wrapper">
+            <SocialShare
+              url="https://stefanhardwarereloaded6.onrender.com"
+              title="Stefan's Hardware Blog - Expert Hardware Reviews and Analysis"
+            />
           </div>
         </div>
       </div>
