@@ -7,9 +7,15 @@ import { defaultBlogs } from "@/data/defaultBlogs";
 function HomeContent() {
   return (
     <>
+      <section className="home--intro--section" style={{margin: '2rem 0', padding: '1rem', background: '#f8f8f8', borderRadius: '8px'}}>
+        <h2>Welcome to Stefan Hardware</h2>
+        <p>
+          Stefan Hardware is your go-to blog for the latest hardware news, in-depth reviews, and expert analysis of computer components, tech innovations, and industry trends. Whether you're a tech enthusiast, a professional, or just starting to explore the world of hardware, our blog provides valuable insights, tips, and updates to keep you informed. Dive into our articles to discover hardware buying guides, performance benchmarks, troubleshooting advice, and much more. Stay ahead in the fast-evolving world of technology with Stefan Hardware!
+        </p>
+      </section>
       <div className="home--image--container">
         <img
-          src="/images/home.jpg"
+          src="/images/hardware-home.jpg"
           alt="Stefan Hardware Blog - Latest hardware news and reviews"
           title="Welcome to Stefan Hardware"
         />

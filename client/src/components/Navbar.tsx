@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 import { AiOutlineHome } from "react-icons/ai";
 import Link from "next/link";
