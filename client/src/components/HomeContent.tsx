@@ -16,7 +16,13 @@ function HomeContent() {
           <div className="home--image--p">
             <h2>Your Source for the Latest Hardware News & Reviews</h2>
             <p>
-              Welcome to Stefan's Hardware Blog! Stay up to date with the latest news, in-depth reviews, and expert insights on CPUs, GPUs, and all things tech. Whether you're a PC enthusiast, gamer, or just curious about the newest hardware trends, you'll find valuable information and tips here. Explore our pinned blogs below or browse the latest articles for detailed guides and honest opinions.
+              Welcome to Stefan's Hardware Blog! Here, you’ll find the latest <a href="/blogs" style={{ color: '#0070f3', textDecoration: 'underline' }}>hardware news</a>, in-depth reviews, and expert tech insights covering everything from CPUs and GPUs to the newest trends in computer technology. Whether you’re a PC enthusiast, gamer, or simply curious about the world of hardware, our blog is designed to keep you informed and inspired.
+            </p>
+            <p>
+              Our mission is to provide honest reviews, practical guides, and up-to-date news for everyone interested in computer hardware. We break down complex topics, compare the latest products, and offer tips to help you make the best choices for your next build or upgrade. Don’t miss our <a href="/blogs/1" style={{ color: '#0070f3', textDecoration: 'underline' }}>feature on NVIDIA’s new GPUs</a> or our deep dive into <a href="/blogs/2" style={{ color: '#0070f3', textDecoration: 'underline' }}>AMD Ryzen processors</a>.
+            </p>
+            <p>
+              Want to know more about the person behind the blog? Visit the <a href="/about" style={{ color: '#0070f3', textDecoration: 'underline' }}>About Me</a> page to learn about my passion for technology and why I started this blog. Thank you for joining our community—explore our pinned blogs below or browse the latest articles for detailed guides and honest opinions. Your journey into the world of hardware starts here!
             </p>
           </div>
         </div>
