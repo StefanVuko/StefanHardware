@@ -8,13 +8,17 @@ function HomeContent() {
   return (
     <>
       <div className="home--image--container">
-        <img src="/images/home.jpg"></img>
+        <img
+          src="/images/home.jpg"
+          alt="Stefan Hardware Blog - Latest hardware news and reviews"
+          title="Welcome to Stefan Hardware"
+        />
         <div className="home--image--text">
           <div className="home--image--heading">
-            <p>Stefan's Hardware Blog</p>
+            <h1>Stefan's Hardware Blog</h1>
           </div>
           <div className="home--image--p">
-            <p>My project for WFP-2 to measure SEO results</p>
+            <p>Your trusted source for hardware news, reviews, and insights</p>
           </div>
         </div>
       </div>
