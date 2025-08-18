@@ -3,7 +3,7 @@ function Author() {
     <>
       <div className="author--content--container">
         <div className="author--content--heading">
-          <h2>Author</h2>
+          <p>Author</p>
         </div>
         <div className="author--content--text">
           <p>

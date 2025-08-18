@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 import Link from "next/link";
 import Keyword from "./Keyword";
@@ -20,7 +20,7 @@ function BlogPreview({ id, heading, summary, keywords }: BlogPreviewProps) {
       <div className="blog--preview--container">
         <div className="blog--preview--heading">
           <Link href={`/blogs/${id}`}>
-            <h2>{heading}</h2>
+            <p>{heading}</p>
           </Link>
         </div>
         <div className="blog--preview--text">

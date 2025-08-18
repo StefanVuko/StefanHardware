@@ -11,7 +11,7 @@ function HomeContent() {
         <img src="/images/home.jpg"></img>
         <div className="home--image--text">
           <div className="home--image--heading">
-            <h1>Stefan's Hardware Blog</h1>
+            <p>Stefan's Hardware Blog</p>
           </div>
           <div className="home--image--p">
             <p>My project for WFP-2 to measure SEO results</p>
@@ -25,7 +25,7 @@ function HomeContent() {
       <EmptySpace></EmptySpace>
       <div className="home--blog--container">
         <div className="home--blog--heading">
-          <h2>Pinned Blogs</h2>
+          <p>Pinned Blogs</p>
         </div>
         <div className="home--blog--preview">
           {defaultBlogs.map((blog: any) => {
