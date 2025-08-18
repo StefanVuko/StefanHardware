@@ -24,7 +24,11 @@ function Author() {
         </div>
       </div>
       <div className="author--image--container">
-        <img src="/images/user.jpg" alt="Stefan - Hardware Blog Author" />
+        <img
+          src="/images/user.jpg"
+          alt="Stefan - Hardware Blog Author"
+          title="Stefan - Hardware Blog Author"
+        />
       </div>
     </>
   );

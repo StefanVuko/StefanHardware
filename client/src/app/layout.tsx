@@ -35,3 +35,5 @@ export default function RootLayout({
     </html>
   );
 }
+
+<meta name="description" content="Your blog description here" />;
