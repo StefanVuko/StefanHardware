@@ -15,9 +15,8 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Stefan Hardware - Latest Hardware News and Reviews",
   description:
-    "Stay up-to-date with the latest hardware news, in-depth reviews, and expert analysis of computer components, tech innovations, and industry trends. Your trusted source for hardware insights.",
-  keywords:
-    "hardware, tech news, computer hardware, hardware reviews, tech reviews",
+    "Stay updated with the latest hardware news and reviews. Your trusted source for hardware insights and tech innovations.",
+  keywords: "hardware, tech news, reviews",
 };
 
 export default function RootLayout({
