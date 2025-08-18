@@ -13,14 +13,15 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Stefan Hardware Blog | Hardware News, Reviews & Tech Insights",
-  description: "Stay updated with the latest hardware news, in-depth reviews, and tech insights. Stefan Hardware Blog covers CPUs, GPUs, and all things tech.",
+  title: "Stefan Hardware Blog | News & Tech Reviews",
+  description:
+    "Your expert source for in-depth hardware analysis, latest tech reviews, and CPU/GPU insights. Get trusted hardware news and professional reviews from Stefan's Hardware Blog.",
   icons: {
     icon: "/favicon.ico",
     apple: "/apple-touch-icon.png",
   },
   alternates: {
-    canonical: "https://stefanhardwarereloaded.onrender.com/",
+    canonical: "https://stefanhardwarereloaded2.onrender.com/",
   },
 };
 
@@ -31,13 +32,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <head>
-        <title>Stefan Hardware Blog | Hardware News, Reviews & Tech Insights</title>
-        <meta name="description" content="Stay updated with the latest hardware news, in-depth reviews, and tech insights. Stefan Hardware Blog covers CPUs, GPUs, and all things tech." />
-        <link rel="icon" href="/favicon.ico" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-        <link rel="canonical" href="https://stefanhardwarereloaded.onrender.com/" />
-      </head>
+      <head />
       <body className={`${inter.className} app-container`}>
         <div className="site-wrapper">{children}</div>
       </body>
