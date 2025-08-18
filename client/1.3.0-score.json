@@ -1,0 +1,8 @@
+{
+  "score": 75,
+  "hints": [
+    { "message": "Add alt attributes to images", "type": "image" },
+    { "message": "Improve page loading speed", "type": "performance" },
+    { "message": "Use semantic HTML tags", "type": "html" }
+  ]
+}

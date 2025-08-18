@@ -31,10 +31,10 @@ export default async function BlogPage({ params }: PageProps) {
   }
 
   return (
-    <main>
+    <article>
       <Navbar />
       <BlogComponent blog={blog} />
       <Footer />
-    </main>
+    </article>
   );
 }

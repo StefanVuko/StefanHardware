@@ -1,6 +1,6 @@
-import { AiFillGithub } from "react-icons/ai"
-import { FaUniversity } from "react-icons/fa"
-import { AiFillMail } from "react-icons/ai"
+import { AiFillGithub } from "react-icons/ai";
+import { FaUniversity } from "react-icons/fa";
+import { AiFillMail } from "react-icons/ai";
 
 function Footer() {
   return (
@@ -10,13 +10,25 @@ function Footer() {
       </div>
       <div className="footer--icons">
         <ul className="footer--iconlist">
-          <li className="footer--item"><a href="https://github.com/StefanVuko"><AiFillGithub /></a></li>
-          <li className="footer--item"><a href="https://www.fh-campuswien.ac.at"><FaUniversity /></a></li>
-          <li className="footer--item"><a href="mailto:stefanvuko16@outlook.de"><AiFillMail /></a></li>
+          <li className="footer--item">
+            <a href="https://github.com/StefanVuko">
+              <AiFillGithub />
+            </a>
+          </li>
+          <li className="footer--item">
+            <a href="https://www.fh-campuswien.ac.at">
+              <FaUniversity />
+            </a>
+          </li>
+          <li className="footer--item">
+            <a href="mailto:stefanvuko16@outlook.de">
+              <AiFillMail />
+            </a>
+          </li>
         </ul>
       </div>
     </footer>
-  )
+  );
 }
 
-export default Footer
+export default Footer;

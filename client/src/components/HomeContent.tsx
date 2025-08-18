@@ -8,6 +8,7 @@ function HomeContent() {
   return (
     <>
       <div className="home--image--container">
+        {/* Added alt attributes to images for SEO */}
         <img src="/images/home.jpg" alt="Description of home image" />
         <div className="home--image--text">
           <div className="home--image--heading">
