@@ -8,11 +8,32 @@ function HomeContent() {
   return (
     <>
       <h1>Hardware News, Reviews & Analysis</h1>
+      <h2>Welcome to Stefan's Hardware Blog</h2>
       <p>
-        Welcome to Stefan's Hardware Blog – your source for the latest hardware
-        news, in-depth reviews, and technology trends. Stay informed about
-        everything related to hardware, components, and more.
+        Your source for the latest hardware news, in-depth reviews, and
+        technology trends. Stay informed about everything related to hardware,
+        components, and more. We provide expert analysis, buying guides, and
+        hands-on reviews to help you make informed decisions about your next
+        hardware purchase.
       </p>
+      <section>
+        <h2>Why Follow Our Hardware Blog?</h2>
+        <ul>
+          <li>Comprehensive hardware news and updates</li>
+          <li>Detailed reviews of the latest components</li>
+          <li>Expert tips and buying guides</li>
+          <li>Technology trends and analysis</li>
+        </ul>
+      </section>
+      <section>
+        <h3>Featured Hardware Topics</h3>
+        <ul>
+          <li>CPUs, GPUs, and motherboards</li>
+          <li>PC builds and upgrades</li>
+          <li>Storage solutions and peripherals</li>
+          <li>Emerging tech and industry news</li>
+        </ul>
+      </section>
       <div className="home--image--container">
         <img
           src="/images/hardware-home.jpg"

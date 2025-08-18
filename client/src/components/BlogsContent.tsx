@@ -1,6 +1,6 @@
-'use client';
+"use client";
 
-'use client';
+"use client";
 
 import { useState, useEffect } from "react";
 import BlogPreview from "./BlogPreview";
@@ -49,8 +49,8 @@ function BlogsContent() {
         setBlogs(resp.blogs);
         setFilteredBlogs(resp.blogs);
       })
-      .catch(error => {
-        console.error('Error fetching blogs:', error);
+      .catch((error) => {
+        console.error("Error fetching blogs:", error);
       });
   }, []);
 
@@ -80,7 +80,7 @@ function BlogsContent() {
     <>
       <div className="blogs--heading--container">
         <div className="blogs--heading">
-          <h2>My Blogs</h2>
+          <h2>Latest Hardware Blog Posts</h2>
         </div>
         <div className="blogs--searchbar">
           <input
