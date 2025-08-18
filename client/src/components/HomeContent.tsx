@@ -9,7 +9,7 @@ function HomeContent() {
     <>
       <div className="home--image--container">
         <img
-          src="/images/home.jpg"
+          src="/images/hardware-blog-hero.jpg"
           alt="Stefan Hardware Blog - Latest hardware news and reviews"
           title="Welcome to Stefan Hardware"
         />
