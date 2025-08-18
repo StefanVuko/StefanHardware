@@ -8,7 +8,7 @@ function HomeContent() {
   return (
     <>
       <div className="home--image--container">
-        <img src="/images/home.jpg"></img>
+        <img src="/images/home.jpg" alt="Stefan's Hardware Blog featured image showing computer components"></img>
         <div className="home--image--text">
           <div className="home--image--heading">
             <p>Stefan's Hardware Blog</p>

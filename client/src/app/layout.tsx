@@ -13,8 +13,13 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  //title: "Stefan Hardware",
-  //description: "Hardware reviews and tech blog",
+  title: "Stefan Hardware - Latest Hardware News and Reviews",
+  description: "Stay up to date with the latest hardware news, in-depth reviews, and expert analysis of computer components, peripherals, and tech innovations.",
+  openGraph: {
+    title: "Stefan Hardware - Latest Hardware News and Reviews",
+    description: "Stay up to date with the latest hardware news, in-depth reviews, and expert analysis of computer components, peripherals, and tech innovations.",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
