@@ -10,6 +10,10 @@ export default function HomePage() {
       <Navbar />
       <HomeContent />
       <Footer />
+      <h2>Latest Hardware Reviews</h2>
+      <p>Stay updated with our latest reviews and insights on hardware products.</p>
+      <h3>Featured Articles</h3>
+      <p>Check out our featured articles for in-depth analysis and recommendations.</p>
     </main>
   );
 }
