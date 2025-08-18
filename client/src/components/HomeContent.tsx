@@ -8,13 +8,22 @@ function HomeContent() {
   return (
     <>
       <div className="home--image--container">
-        <img src="/images/home.jpg"></img>
+        <img
+          src="/images/home.jpg"
+          alt="Latest hardware reviews and tech updates - Stefan Hardware blog homepage"
+          title="Stefan Hardware Blog - Your source for hardware reviews"
+        />
         <div className="home--image--text">
           <div className="home--image--heading">
-            <p>Stefan's Hardware Blog</p>
+            <p>Welcome to Stefan's Hardware Blog</p>
           </div>
           <div className="home--image--p">
-            <p>My project for WFP-2 to measure SEO results</p>
+            <p>
+              Your ultimate destination for comprehensive hardware reviews,
+              expert analysis, and the latest tech insights. Stay informed about
+              cutting-edge computer components, performance benchmarks, and
+              industry trends.
+            </p>
           </div>
         </div>
       </div>
