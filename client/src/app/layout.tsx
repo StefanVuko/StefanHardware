@@ -13,8 +13,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  //title: "Stefan Hardware",
-  //description: "Hardware reviews and tech blog",
+  title: "Stefan Hardware",
+  description: "Hardware reviews and tech blog",
 };
 
 export default function RootLayout({
