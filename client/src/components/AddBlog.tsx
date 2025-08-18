@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 import { useState } from "react";
 import Link from "next/link";
@@ -31,14 +31,17 @@ function AddBlog() {
   };
 
   const createBlog = async () => {
-    const heading = (document.getElementById("heading") as HTMLInputElement).value;
+    const heading = (document.getElementById("heading") as HTMLInputElement)
+      .value;
     const type = (document.getElementById("type") as HTMLInputElement).value;
-    const summary = (document.getElementById("summary") as HTMLInputElement).value;
+    const summary = (document.getElementById("summary") as HTMLInputElement)
+      .value;
     const text = (document.getElementById("text") as HTMLInputElement).value;
-    const keywords = (document.getElementById("keywords") as HTMLInputElement).value;
+    const keywords = (document.getElementById("keywords") as HTMLInputElement)
+      .value;
     const date = new Date().toLocaleDateString();
     const isPinned = false;
-    
+
     const newBlog = {
       heading,
       text,
@@ -52,22 +55,25 @@ function AddBlog() {
     console.log(newBlog);
 
     try {
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/createNewBlog`, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(newBlog),
-      });
-      
+      const response = await fetch(
+        `${process.env.NEXT_PUBLIC_API_URL}/createNewBlog`,
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(newBlog),
+        }
+      );
+
       if (!response.ok) {
-        throw new Error('Failed to create blog');
+        throw new Error("Failed to create blog");
       }
 
-      console.log('Blog created successfully');
+      console.log("Blog created successfully");
       return response.status;
     } catch (error) {
-      console.error('Error creating blog:', error);
+      console.error("Error creating blog:", error);
       throw error;
     }
   };

@@ -1,7 +1,6 @@
 @font-face {
   font-family: "Inter";
-  src: local("Inter"),
-    url("/fonts/Inter-Regular.ttf") format("truetype");
+  src: local("Inter"), url("/fonts/Inter-Regular.ttf") format("truetype");
 }
 
 :root {
@@ -127,8 +126,12 @@ a:hover {
 }
 
 @keyframes spin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
 /* Your existing styles */
@@ -154,11 +157,11 @@ a:hover {
   .navbar--right {
     min-width: auto;
   }
-  
+
   nav {
     padding: 0 1rem;
   }
-  
+
   .navbar--item {
     padding: 0.5rem;
   }

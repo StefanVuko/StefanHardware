@@ -1,4 +1,4 @@
-'use client';
+"use client";
 
 function Filter({ onSortChange, onTagChange }: any) {
   const handleTagClick = (tag: string) => {

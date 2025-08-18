@@ -1,4 +1,4 @@
-import { Blog } from '@/types';
+import { Blog } from "@/types";
 import { defaultBlogs } from "@/data/defaultBlogs";
 import { NextRequest, NextResponse } from "next/server";
 
@@ -6,14 +6,11 @@ type RouteContext = {
   params: Promise<{ id: string }>;
 };
 
-export async function GET(
-  request: NextRequest,
-  context: RouteContext
-) {
+export async function GET(request: NextRequest, context: RouteContext) {
   try {
     const { id } = await context.params;
     const blogId = parseInt(id);
-    
+
     if (isNaN(blogId)) {
       return new NextResponse(null, { status: 400 });
     }
@@ -31,14 +28,11 @@ export async function GET(
   }
 }
 
-export async function DELETE(
-  request: NextRequest,
-  context: RouteContext
-) {
+export async function DELETE(request: NextRequest, context: RouteContext) {
   try {
     const { id } = await context.params;
     const blogId = parseInt(id);
-    
+
     if (isNaN(blogId)) {
       return new NextResponse(null, { status: 400 });
     }
@@ -52,14 +46,11 @@ export async function DELETE(
   }
 }
 
-export async function PATCH(
-  request: NextRequest,
-  context: RouteContext
-) {
+export async function PATCH(request: NextRequest, context: RouteContext) {
   try {
     const { id } = await context.params;
     const blogId = parseInt(id);
-    
+
     if (isNaN(blogId)) {
       return new NextResponse(null, { status: 400 });
     }

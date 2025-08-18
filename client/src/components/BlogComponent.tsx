@@ -20,8 +20,8 @@ interface BlogComponentProps {
 
 function BlogComponent({ blog }: BlogComponentProps) {
   useEffect(() => {
-    if (typeof window !== 'undefined') {
-      Modal.setAppElement('body');
+    if (typeof window !== "undefined") {
+      Modal.setAppElement("body");
     }
   }, []);
 
@@ -36,10 +36,10 @@ function BlogComponent({ blog }: BlogComponentProps) {
         method: "DELETE",
       });
       if (!response.ok) {
-        throw new Error('Failed to delete blog');
+        throw new Error("Failed to delete blog");
       }
     } catch (error) {
-      console.error('Error deleting blog:', error);
+      console.error("Error deleting blog:", error);
     }
   };
 
@@ -50,10 +50,10 @@ function BlogComponent({ blog }: BlogComponentProps) {
         method: "PATCH",
       });
       if (!response.ok) {
-        throw new Error('Failed to update pin status');
+        throw new Error("Failed to update pin status");
       }
     } catch (error) {
-      console.error('Error updating pin status:', error);
+      console.error("Error updating pin status:", error);
     }
   };
 
