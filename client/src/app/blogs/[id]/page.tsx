@@ -37,9 +37,15 @@ export default async function BlogPage({ params }: PageProps) {
         <h1>{blog.heading} | Hardware Blog</h1>
         <h2>Hardware News, Reviews & Analysis</h2>
         <p>
-          Read our latest hardware blog post: {blog.heading}. Stay informed with expert reviews, news, and guides from Stefan Hardware.
+          Read our latest hardware blog post: {blog.heading}. Stay informed with
+          expert reviews, news, and guides from Stefan Hardware.
         </p>
-        <img src="/images/hardware-preview.jpg" alt={`Hardware blog post: ${blog.heading} - Stefan Hardware`} width="600" height="300" />
+        <img
+          src="/images/hardware-preview.jpg"
+          alt={`Hardware blog post: ${blog.heading} - Stefan Hardware`}
+          width="600"
+          height="300"
+        />
       </header>
       <BlogComponent blog={blog} />
       <Footer />
