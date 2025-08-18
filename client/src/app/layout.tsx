@@ -13,8 +13,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  //title: "Stefan Hardware",
-  //description: "Hardware reviews and tech blog",
+  title: "Hardware News & Reviews | Stefan's Hardware Blog",
+  description:
+    "Hardware news, reviews, and analysis. Stay updated with the latest in hardware. Stefan's Hardware Blog covers everything about hardware, components, and technology trends.",
 };
 
 export default function RootLayout({

@@ -7,8 +7,17 @@ import { defaultBlogs } from "@/data/defaultBlogs";
 function HomeContent() {
   return (
     <>
+      <h1>Hardware News, Reviews & Analysis</h1>
+      <p>
+        Welcome to Stefan's Hardware Blog – your source for the latest hardware
+        news, in-depth reviews, and technology trends. Stay informed about
+        everything related to hardware, components, and more.
+      </p>
       <div className="home--image--container">
-        <img src="/images/home.jpg"></img>
+        <img
+          src="/images/hardware-home.jpg"
+          alt="hardware news and reviews homepage image"
+        />
         <div className="home--image--text">
           <div className="home--image--heading">
             <p>Stefan's Hardware Blog</p>
