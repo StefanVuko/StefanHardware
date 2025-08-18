@@ -1,6 +1,6 @@
-'use client';
+"use client";
 
-'use client';
+"use client";
 
 import { useState, useEffect } from "react";
 import BlogPreview from "./BlogPreview";
@@ -11,8 +11,8 @@ import Filter from "./Filter";
 import { Blog } from "@/types";
 
 function BlogsContent() {
-  const [blogs, setBlogs] = useState([]);
-  const [filteredBlogs, setFilteredBlogs] = useState([]); // State for filtered blogs
+  const [blogs, setBlogs] = useState<Blog[]>([]);
+  const [filteredBlogs, setFilteredBlogs] = useState<Blog[]>([]); // State for filtered blogs
   const [searchQuery, setSearchQuery] = useState("");
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isFilterOpen, setIsFilterOpen] = useState(false);
@@ -24,38 +24,22 @@ function BlogsContent() {
   };
 
   const handleTagChange = (tag: string) => {
-    setSelectedTags(
-      (prevTags) =>
-        prevTags.includes(tag)
-          ? prevTags.filter((t) => t !== tag) // Remove tag if it's already selected
-          : [...prevTags, tag] // Add tag if it's not selected
+    setSelectedTags((prevTags) =>
+      prevTags.includes(tag)
+        ? prevTags.filter((t) => t !== tag)
+        : [...prevTags, tag]
     );
   };
 
-  const handleOpenModal = () => {
-    setIsModalOpen(true);
-  };
-
-  const handleCloseModal = () => {
-    setIsModalOpen(false);
-  };
-
   useEffect(() => {
-    fetch(`${process.env.NEXT_PUBLIC_API_URL}/getBlogs`, {
-      method: "GET",
-    })
-      .then((resp) => resp.json())
-      .then((resp) => {
-        setBlogs(resp.blogs);
-        setFilteredBlogs(resp.blogs);
-      })
-      .catch(error => {
-        console.error('Error fetching blogs:', error);
-      });
-  }, []);
+    let updatedBlogs = [...blogs];
 
-  useEffect(() => {
-    let updatedBlogs = blogs;
+    // Sort blogs
+    if (sortOrder === "oldest") {
+      updatedBlogs.sort((a, b) => (a.date > b.date ? 1 : -1));
+    } else {
+      updatedBlogs.sort((a, b) => (a.date < b.date ? 1 : -1));
+    }
 
     // Filter by search query
     if (searchQuery) {
@@ -75,6 +59,13 @@ function BlogsContent() {
 
     setFilteredBlogs(updatedBlogs);
   }, [searchQuery, blogs, selectedTags, sortOrder]);
+
+  const handleOpenModal = () => {
+    setIsModalOpen(true);
+  };
+  const handleCloseModal = () => {
+    setIsModalOpen(false);
+  };
 
   return (
     <>

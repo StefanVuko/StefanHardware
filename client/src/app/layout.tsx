@@ -25,7 +25,20 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <meta name="description" content="Your page description here" />
+        <title>Stefan's Hardware Blog – Latest Hardware News & Reviews</title>
+        <meta
+          name="description"
+          content="Stay updated with the latest hardware news, reviews, and insights. Explore in-depth articles on CPUs, GPUs, and more at Stefan's Hardware Blog."
+        />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="apple-touch-icon" href="/favicon.svg" />
+        <link
+          rel="canonical"
+          href="https://stefanhardwarereloaded10.onrender.com/"
+        />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta charSet="utf-8" />
+        <meta name="lang" content="en" />
       </head>
       <body className={`${inter.className} app-container`}>
         <div className="site-wrapper">{children}</div>
