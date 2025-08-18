@@ -22,34 +22,17 @@ export const metadata: Metadata = {
   },
 };
 
-import Head from "next/head";
-import { useEffect } from "react";
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  // Remove X-Powered-By header (for custom server, but also set in next.config.js)
-  useEffect(() => {
-    if (typeof window !== "undefined") {
-      if (window.document && window.document.head) {
-        const meta = document.createElement("meta");
-        meta.name = "generator";
-        meta.content = "Stefan Hardware Blog";
-        document.head.appendChild(meta);
-      }
-    }
-  }, []);
 
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <Head>
+      <head>
         <link
           rel="canonical"
           href="https://stefanhardwarereloaded6.onrender.com/"
         />
-      </Head>
+      </head>
       <body className={`${inter.className} app-container`}>
         <div className="site-wrapper">{children}</div>
       </body>
