@@ -13,8 +13,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  //title: "Stefan Hardware",
-  //description: "Hardware reviews and tech blog",
+  title: "Stefan Hardware",
+  description: "Hardware reviews and tech blog",
 };
 
 export default function RootLayout({
@@ -24,6 +24,12 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        <title>Stefan Hardware</title>
+        <meta name="description" content="Hardware reviews and tech blog" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <h1>Welcome to Stefan Hardware</h1>
+      </head>
       <body className={`${inter.className} app-container`}>
         <div className="site-wrapper">{children}</div>
       </body>
